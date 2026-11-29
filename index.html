@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prajwal Suryavanshi — Backend Engineer</title>
+    <meta name="description" content="Prajwal Suryavanshi — Backend Software Engineer at KreditBee building real-time, event-driven decision systems on AWS.">
+    <meta name="theme-color" content="#0b0b0c">
+    <script>
+        // Enable JS-only styles; if script.js fails to load, fall back to a fully visible static page.
+        document.documentElement.classList.add('js');
+        setTimeout(function () { if (!window.__portfolioReady) document.documentElement.classList.remove('js'); }, 4000);
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/efa39634a1.js" crossorigin="anonymous"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ============ LOADER ============ -->
+    <div class="loader" id="loader" aria-hidden="true">
+        <div class="loader-inner">
+            <span class="loader-name">Prajwal Suryavanshi</span>
+            <span class="loader-count" id="loader-count">0</span>
+        </div>
+        <div class="loader-bar"><span id="loader-bar"></span></div>
+    </div>
+
+    <!-- ============ CURSOR + PROGRESS ============ -->
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="nav">
+        <a href="#home" class="brand" aria-label="Home" data-magnetic>
+            <span class="brand-mark">P</span><span class="brand-text">rajwal<i>.</i></span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cmdk-btn" id="cmdk-open" aria-label="Open command palette" data-magnetic>
+                <i class="fa-solid fa-magnifying-glass"></i><kbd>⌘K</kbd>
+            </button>
+            <button class="round-btn" id="theme-toggle" aria-label="Toggle theme" data-magnetic><i class="fa-solid fa-sun"></i></button>
+            <button class="round-btn menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- Fullscreen mobile menu -->
+    <div class="menu" id="menu" aria-hidden="true">
+        <nav class="menu-links" aria-label="Mobile">
+            <a href="#about"><span>01</span>About</a>
+            <a href="#work"><span>02</span>Work</a>
+            <a href="#projects"><span>03</span>Projects</a>
+            <a href="#contact"><span>04</span>Contact</a>
+        </nav>
+        <div class="menu-foot">
+            <a href="mailto:prajwalsuryavanshi0@gmail.com">prajwalsuryavanshi0@gmail.com</a>
+            <div class="menu-socials">
+                <a href="https://github.com/Prajwal-101" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/prajwalsuryavanshi/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="Prajwal_Suryavanshi.pdf" target="_blank" rel="noopener" aria-label="Resume"><i class="fa-solid fa-file-lines"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="home">
+            <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-glow" aria-hidden="true"></div>
+
+            <div class="wrap hero-content">
+                <div class="hero-top">
+                    <span class="chip-live"><span class="pulse"></span>Open to opportunities</span>
+                    <span class="hero-clock mono">BLR <span id="clock">--:--</span> IST</span>
+                </div>
+
+                <h1 class="hero-title" aria-label="Prajwal Suryavanshi">
+                    <span class="line"><span class="line-inner">Prajwal</span></span>
+                    <span class="line"><span class="line-inner outline">Suryavanshi</span></span>
+                </h1>
+
+                <div class="hero-bottom">
+                    <p class="hero-lede">
+                        Backend engineer at <strong>KreditBee</strong> building
+                        <span class="hl">real-time decision systems</span> that handle
+                        <strong>1.6M+ requests a day</strong> on AWS.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#work" class="btn btn-accent" data-magnetic><span>See my work</span><i class="fa-solid fa-arrow-down"></i></a>
+                        <a href="Prajwal_Suryavanshi.pdf" target="_blank" rel="noopener" class="btn btn-line" data-magnetic><span>View CV</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-cue mono" aria-label="Scroll to about"><span>scroll</span><i></i></a>
+        </section>
+
+        <!-- ============ MARQUEE ============ -->
+        <div class="marquee" aria-label="Technologies">
+            <div class="marquee-track">
+                <ul>
+                    <li>Python</li><li>✦</li><li>AWS Lambda</li><li>✦</li><li>SQS</li><li>✦</li><li>Redis</li><li>✦</li>
+                    <li>FastAPI</li><li>✦</li><li>MySQL</li><li>✦</li><li>Event-Driven</li><li>✦</li><li>Distributed Systems</li><li>✦</li>
+                    <li>CloudWatch</li><li>✦</li><li>Docker</li><li>✦</li>
+                </ul>
+                <ul aria-hidden="true">
+                    <li>Python</li><li>✦</li><li>AWS Lambda</li><li>✦</li><li>SQS</li><li>✦</li><li>Redis</li><li>✦</li>
+                    <li>FastAPI</li><li>✦</li><li>MySQL</li><li>✦</li><li>Event-Driven</li><li>✦</li><li>Distributed Systems</li><li>✦</li>
+                    <li>CloudWatch</li><li>✦</li><li>Docker</li><li>✦</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ============ ABOUT (BENTO) ============ -->
+        <section class="section" id="about">
+            <div class="wrap">
+                <header class="sec-head" data-reveal>
+                    <span class="sec-num mono">01 / About</span>
+                    <h2 class="sec-title" data-scramble>Engineer, systems thinker, problem solver.</h2>
+                </header>
+
+                <div class="bento">
+                    <article class="tile tile-photo" data-reveal data-tilt>
+                        <img src="images/profile.jpg" alt="Prajwal Suryavanshi at IIIT Allahabad" loading="lazy">
+                        <div class="photo-tag mono"><i class="fa-solid fa-location-dot"></i> IIIT Allahabad</div>
+                    </article>
+
+                    <article class="tile tile-intro" data-reveal>
+                        <span class="tile-label mono">// hello</span>
+                        <p class="intro-big">I turn complex business rules into <em>reliable, observable</em> backend services.</p>
+                        <p class="muted">Backend Software Engineer with 2 years of experience designing, building and owning scalable,
+                            event-driven microservices on AWS. Experienced in real-time and high-volume batch processing,
+                            distributed systems, reliability and observability &mdash; and comfortable working with product and
+                            cross-functional teams in Agile environments.</p>
+                    </article>
+
+                    <article class="tile tile-stat" data-reveal>
+                        <span class="stat-n" data-count="1.6" data-dec="1" data-suf="M+">0</span>
+                        <span class="muted">invocations / day</span>
+                    </article>
+                    <article class="tile tile-stat" data-reveal>
+                        <span class="stat-n" data-count="11.5" data-dec="1" data-suf="M+">0</span>
+                        <span class="muted">bureau reassessments in 1 month</span>
+                    </article>
+                    <article class="tile tile-stat" data-reveal>
+                        <span class="stat-n" data-count="850" data-suf="+">0</span>
+                        <span class="muted">credit rules · 4 products</span>
+                    </article>
+                    <article class="tile tile-stat" data-reveal>
+                        <span class="stat-n" data-count="30" data-pre="~" data-suf="%">0</span>
+                        <span class="muted">faster incident resolution</span>
+                    </article>
+
+                    <article class="tile tile-edu" data-reveal>
+                        <span class="tile-label mono">// education</span>
+                        <h3>M.Tech, Information Technology</h3>
+                        <p class="muted">IIIT Allahabad · 2022 – 2024</p>
+                        <span class="pill-score">CGPA 8.66</span>
+                    </article>
+
+                    <article class="tile tile-award" data-reveal>
+                        <i class="fa-solid fa-trophy"></i>
+                        <div>
+                            <h3>Team Excellence Award</h3>
+                            <p class="muted">BRE redesign · zero-downtime batch at 11.5M scale</p>
+                        </div>
+                    </article>
+
+                    <article class="tile tile-now" data-reveal>
+                        <span class="tile-label mono">// off the clock</span>
+                        <p>Movies, anime &amp; fantasy series 🎬 &mdash; and always learning something new.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ WORK (STACKED CARDS) ============ -->
+        <section class="section section-dark" id="work">
+            <div class="wrap">
+                <header class="sec-head" data-reveal>
+                    <span class="sec-num mono">02 / Experience</span>
+                    <h2 class="sec-title" data-scramble>Software Engineer @ KreditBee</h2>
+                    <p class="sec-sub muted">Nov 2024 – Present · Bangalore</p>
+                </header>
+
+                <div class="stack">
+                    <article class="stack-card" style="--i:0">
+                        <div class="sc-meta mono"><span>01</span><span>Rule engines</span></div>
+                        <div class="sc-body">
+                            <h3>Two real-time credit-eligibility engines</h3>
+                            <p>Owned and extended a band &amp; credit-limit reassessment engine running 850+ rules across 4 loan
+                                products, and a pre-approved salaried-loan engine that identifies high-income customers for
+                                higher loan amounts. Async SQS-based Data Science scoring, retries and per-customer Redis locks
+                                prevent duplicate processing.</p>
+                            <ul class="tags"><li>Python</li><li>Lambda</li><li>API Gateway / ALB</li><li>SQS</li><li>Redis</li></ul>
+                        </div>
+                        <div class="sc-metric"><b>1.6M+</b><span>invocations / day</span></div>
+                    </article>
+
+                    <article class="stack-card" style="--i:1">
+                        <div class="sc-meta mono"><span>02</span><span>Scale · Award</span></div>
+                        <div class="sc-body">
+                            <h3>BRE redesign for batch scale</h3>
+                            <p>Part of a 13-member team that redesigned the Business Rule Engines to process bureau reassessments
+                                alongside live traffic with zero downtime. Built alternative execution flows for batch traffic to
+                                cut third-party API calls and DB load, keeping real-time decisioning unaffected.</p>
+                            <ul class="tags"><li>System Design</li><li>Batch</li><li>Zero downtime</li><li>🏆 Team Excellence Award</li></ul>
+                        </div>
+                        <div class="sc-metric"><b>11.5M+</b><span>reassessments in one month</span></div>
+                    </article>
+
+                    <article class="stack-card" style="--i:2">
+                        <div class="sc-meta mono"><span>03</span><span>Data retention</span></div>
+                        <div class="sc-body">
+                            <h3>Scheduled data-retention service</h3>
+                            <p>Designed and owned a service on AWS EC2 that keeps customer-submitted data from expired loan
+                                journeys and reuses it on later applications &mdash; removing repeat data entry for returning applicants.</p>
+                            <ul class="tags"><li>EC2</li><li>Scheduling</li><li>MySQL</li></ul>
+                        </div>
+                        <div class="sc-metric"><b>3,000+</b><span>customers recovered daily</span></div>
+                    </article>
+
+                    <article class="stack-card" style="--i:3">
+                        <div class="sc-meta mono"><span>04</span><span>Delivery</span></div>
+                        <div class="sc-body">
+                            <h3>Credit-policy changes, end to end</h3>
+                            <p>Shipped new strategies, cutoffs and product rules in close collaboration with product and risk teams,
+                                taking each from requirement to tested production release.</p>
+                            <ul class="tags"><li>Product</li><li>Risk</li><li>Testing</li></ul>
+                        </div>
+                        <div class="sc-metric"><b>150+</b><span>policy changes shipped</span></div>
+                    </article>
+
+                    <article class="stack-card" style="--i:4">
+                        <div class="sc-meta mono"><span>05</span><span>Reliability</span></div>
+                        <div class="sc-body">
+                            <h3>Production stability &amp; observability</h3>
+                            <p>Set up CloudWatch alarms, structured logging and Athena-based log analysis. Resolved 15+ production
+                                incidents and cut mean time to resolution by ~30%.</p>
+                            <ul class="tags"><li>CloudWatch</li><li>Athena</li><li>Logging</li></ul>
+                        </div>
+                        <div class="sc-metric"><b>~30%</b><span>lower MTTR</span></div>
+                    </article>
+
+                    <article class="stack-card" style="--i:5">
+                        <div class="sc-meta mono"><span>06</span><span>Quality</span></div>
+                        <div class="sc-body">
+                            <h3>Engineering quality &amp; mentoring</h3>
+                            <p>Code reviews, unit tests and CI/CD-driven deployments. Wrote technical design documents and onboarded
+                                new team members to the decisioning services.</p>
+                            <ul class="tags"><li>pytest</li><li>CI/CD</li><li>Design docs</li></ul>
+                        </div>
+                        <div class="sc-metric"><b>2</b><span>engineers onboarded</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section class="section" id="skills">
+            <div class="wrap">
+                <header class="sec-head" data-reveal>
+                    <span class="sec-num mono">03 / Toolkit</span>
+                    <h2 class="sec-title" data-scramble>What I work with.</h2>
+                </header>
+
+                <div class="skills" data-reveal>
+                    <div class="skill-tabs" role="tablist" aria-label="Skill categories" id="skill-tabs"></div>
+                    <div class="skill-panel" id="skill-panel" role="tabpanel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ RESEARCH ============ -->
+        <section class="section section-dark" id="research">
+            <div class="wrap">
+                <article class="paper" data-reveal data-spotlight>
+                    <div class="paper-side mono">
+                        <span>04 / Research</span>
+                        <span>IEEE TENCON 2024</span>
+                    </div>
+                    <div class="paper-main">
+                        <h2>Machine Learning Approach for Estimating Optical Properties of a D-Shaped Photonic Crystal Fiber</h2>
+                        <p class="muted">Built Random Forest and ANN models on COMSOL-simulated datasets, reaching <strong>99%+ prediction
+                            accuracy</strong> (R², MAE, MSE) and replacing costly finite-element (FEM) simulations.</p>
+                        <div class="paper-links">
+                            <a href="https://doi.org/10.1109/TENCON61640.2024.10902694" target="_blank" rel="noopener" class="btn btn-accent btn-sm" data-magnetic><span>Read paper</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/Prajwal-101/Photonic-Crystal-Fiber" target="_blank" rel="noopener" class="btn btn-line btn-sm" data-magnetic><i class="fa-brands fa-github"></i><span>Code</span></a>
+                        </div>
+                    </div>
+                    <div class="paper-score" aria-hidden="true"><b>99%</b><span class="mono">accuracy</span></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ PROJECTS ============ -->
+        <section class="section" id="projects">
+            <div class="wrap">
+                <header class="sec-head sec-head-row" data-reveal>
+                    <div>
+                        <span class="sec-num mono">05 / Projects</span>
+                        <h2 class="sec-title" data-scramble>Side quests.</h2>
+                    </div>
+                    <div class="filters" role="group" aria-label="Filter projects">
+                        <button class="filter active" data-filter="all">All</button>
+                        <button class="filter" data-filter="systems">Systems</button>
+                        <button class="filter" data-filter="data">ML &amp; Data</button>
+                    </div>
+                </header>
+
+                <div class="projects" id="projects-grid">
+                    <a class="proj" data-cat="systems" href="https://github.com/Prajwal-101/CPU-Scheduling-Visualizer" target="_blank" rel="noopener" data-tilt data-spotlight>
+                        <span class="proj-icon"><i class="fa-solid fa-microchip"></i></span>
+                        <h3>CPU Scheduling Visualizer</h3>
+                        <p>Console app comparing CPU scheduling algorithms on waiting and turnaround time.</p>
+                        <div class="proj-foot"><span class="mono">C++ · OS</span><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                    <a class="proj" data-cat="systems" href="https://github.com/Prajwal-101/Banking-Management" target="_blank" rel="noopener" data-tilt data-spotlight>
+                        <span class="proj-icon"><i class="fa-solid fa-building-columns"></i></span>
+                        <h3>Banking Management System</h3>
+                        <p>Bank transactions with persistent logs backed by a relational database.</p>
+                        <div class="proj-foot"><span class="mono">Python · MySQL</span><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                    <a class="proj" data-cat="systems" href="https://github.com/Prajwal-101/Smart-Parking" target="_blank" rel="noopener" data-tilt data-spotlight>
+                        <span class="proj-icon"><i class="fa-solid fa-square-parking"></i></span>
+                        <h3>Smart Parking System</h3>
+                        <p>Allocates spaces in a multi-storey building and issues electronic receipts.</p>
+                        <div class="proj-foot"><span class="mono">C++ · OOP</span><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                    <a class="proj" data-cat="data" href="https://github.com/Prajwal-101/Photonic-Crystal-Fiber" target="_blank" rel="noopener" data-tilt data-spotlight>
+                        <span class="proj-icon"><i class="fa-solid fa-wave-square"></i></span>
+                        <h3>Photonic Crystal Fiber ML</h3>
+                        <p>Code behind the IEEE paper &mdash; RF &amp; ANN models replacing FEM simulations.</p>
+                        <div class="proj-foot"><span class="mono">Python · ML · COMSOL</span><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                    <a class="proj" data-cat="data" href="https://github.com/Prajwal-101/Diabetes-Prediction" target="_blank" rel="noopener" data-tilt data-spotlight>
+                        <span class="proj-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+                        <h3>Diabetes Prediction</h3>
+                        <p>ML model assessing a patient's risk of developing diabetes.</p>
+                        <div class="proj-foot"><span class="mono">Python · ML</span><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                    <a class="proj" data-cat="data" href="https://github.com/Prajwal-101/Amazon-Sales-Insights-Dashboard-Power-BI" target="_blank" rel="noopener" data-tilt data-spotlight>
+                        <span class="proj-icon"><i class="fa-solid fa-chart-pie"></i></span>
+                        <h3>Amazon Sales Dashboard</h3>
+                        <p>Interactive overview of sales performance on the Amazon platform.</p>
+                        <div class="proj-foot"><span class="mono">Power BI · DAX</span><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section class="section section-dark contact" id="contact">
+            <div class="wrap">
+                <span class="sec-num mono" data-reveal>06 / Contact</span>
+                <h2 class="contact-title" data-reveal>Let's build<br>something <span class="outline">reliable.</span></h2>
+
+                <div class="contact-grid">
+                    <div class="contact-left" data-reveal>
+                        <a href="mailto:prajwalsuryavanshi0@gmail.com" class="mail-big" data-magnetic>
+                            prajwalsuryavanshi0@gmail.com <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <button class="copy-btn mono" id="copy-email"><i class="fa-regular fa-copy"></i> <span>Copy email</span></button>
+
+                        <ul class="contact-links">
+                            <li><a href="https://www.linkedin.com/in/prajwalsuryavanshi/" target="_blank" rel="noopener"><span>LinkedIn</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+                            <li><a href="https://github.com/Prajwal-101" target="_blank" rel="noopener"><span>GitHub</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+                            <li><a href="Prajwal_Suryavanshi.pdf" target="_blank" rel="noopener"><span>Resume</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+                            <li><a href="tel:+917972863785"><span>+91 79728 63785</span><i class="fa-solid fa-phone"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <form class="form" id="contact-form" data-reveal>
+                        <div class="fl">
+                            <input id="f-name" name="Name" type="text" placeholder=" " autocomplete="name" required>
+                            <label for="f-name">Your name</label>
+                        </div>
+                        <div class="fl">
+                            <input id="f-email" name="Email" type="email" placeholder=" " autocomplete="email" required>
+                            <label for="f-email">Your email</label>
+                        </div>
+                        <div class="fl">
+                            <textarea id="f-msg" name="Message" rows="4" placeholder=" " required></textarea>
+                            <label for="f-msg">Your message</label>
+                        </div>
+                        <button type="submit" class="btn btn-accent btn-block" id="submit-btn" data-magnetic><span>Send message</span><i class="fa-solid fa-paper-plane"></i></button>
+                        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner mono">
+            <span>© <span id="year">2026</span> Prajwal Suryavanshi</span>
+            <span class="footer-mid">Designed &amp; built from scratch · no frameworks</span>
+            <a href="#home" data-magnetic>Back to top ↑</a>
+        </div>
+    </footer>
+
+    <!-- ============ COMMAND PALETTE ============ -->
+    <div class="cmdk" id="cmdk" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+        <div class="cmdk-backdrop" data-close></div>
+        <div class="cmdk-box">
+            <div class="cmdk-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input id="cmdk-input" type="text" placeholder="Type a command or search…" autocomplete="off" aria-label="Search commands">
+                <kbd>esc</kbd>
+            </div>
+            <ul class="cmdk-list" id="cmdk-list" role="listbox"></ul>
+        </div>
+    </div>
+
+    <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
